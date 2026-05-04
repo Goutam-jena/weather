@@ -1,0 +1,29 @@
+# Virtual Environments
+venv/
+myenv/
+env/
+ENV/
+auth_venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables (SENSITIVE)
+.env
+.flaskenv
+
+# IDE Settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Large Data files
+*.csv
+*.json
+!package.json
+!package-lock.json
